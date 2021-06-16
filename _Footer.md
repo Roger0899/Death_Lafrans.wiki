@@ -1,2 +1,2 @@
 # Licencia
- Pública Eclipse (EPL) es una licencia de software de código abierto utilizada por la Fundación Eclipse para su software
+Licencia (Eclipse libre) - mira el archivo LICENSE.md para detalles
