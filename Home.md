@@ -55,3 +55,9 @@ La denominación neoplasias malignas engloba más de un centenar de enfermedades
 </th>
 <th>Vista de águila: Las personas que sufren y tiene mas posibilidades de enfermarse o de tener mayor problemas suelen tener mayor sensibilidad en su vida cotidiana.</th>
 </tr>
+</table>
+
+## Información del proyecto
+<p>Para mayor informacion de nuestro proyecto visita el siguiente enlace:</p>
+<a href="https://ericalejandro5.wixsite.com/home" rel="nofollow">Death_Lafrans</a>
+
