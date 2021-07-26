@@ -42,3 +42,7 @@ La hepatitis A y la hepatitis E generalmente se transmiten a través del contact
 La denominación neoplasias malignas engloba más de un centenar de enfermedades que se distinguen entre sí por su origen, etiología, localización anatómica, estructura y características microscópicas, comportamiento clínico y funcional, y por su respuesta al tratamiento 1,24-6. La Clasificación Internacional de Enfermedades-CIE, décima revisión, utiliza criterios topográficos, es decir de acuerdo con la localización anatómica o el órgano de origen del tumor 
 
 ![Vargas-H -Neoplasias-del-TGI-portada-300x435](https://user-images.githubusercontent.com/86008397/126920199-be3d5464-79d7-4059-931b-b96bd06807ed.jpg)
+
+## País Investigado con casos de mayor Enfermedades
+
+![HEIOSHuaVIMzls9kD26XpExvcY8WMZlFA3E](https://user-images.githubusercontent.com/86008397/126952111-2f5ea7c2-61d9-49e9-a7e2-00bf8a6cf333.jpg)
