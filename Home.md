@@ -50,8 +50,8 @@ La denominación neoplasias malignas engloba más de un centenar de enfermedades
 <a id="user-content-beneficios-de-las-enfermedades" class="anchor" href="#beneficios-de-las-enfermedades" aria-hidden="true"><svg class="octicon octicon-link" viewbox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>BENEFICIOS DE LAS ENFERMEDADES</h2>
 <table role="table">
 <tr>
-<th>Mayor inteligencia: Algunos usuarios de juegos de video han demostrado mayor rendimiento, velocidad y precisión en sus actividades diarias.</th>
+<th>Mayor Cuidado: Algunos usuarios de juegos de video han demostrado mayor rendimiento, velocidad y precisión en sus actividades diarias.</th>
 <th>Más alerta: Este tipo de entretenimiento mejora las habilidades de los niños con dislexia y, además, aumenta la capacidad de atención.</th>
 <th>Analgésicos: Los videojuegos, sobre todo los de realidad virtual, ayudan a reducir la ansiedad por algún malestar físico, al disminuir el estrés y el miedo.</th>
-<th>Vista de águila: Las personas fanáticas de los juegos de acción tienen mayor sensibilidad para distinguir los cambios sutiles en el brillo de una imagen.</th>
+<th>Vista de águila: Las personas que sufren y tiene mas posibilidades de enfermarse o de tener mayor problemas suelen tener mayor sensibilidad en su vida cotidiana.</th>
 </tr>
