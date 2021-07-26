@@ -28,11 +28,15 @@ Se estima que aproximadamente 15,4 millones de personas mayores de 20 años pade
 ## Neumonía
 La neumonía es una infección que inflama los sacos aéreos de uno o ambos pulmones. Los sacos aéreos se pueden llenar de líquido o pus (material purulento), lo que provoca tos con flema o pus, fiebre, escalofríos y dificultad para respirar.
 
+![neumoníaFTD](https://user-images.githubusercontent.com/86008397/126923761-aa9da16e-51d9-4218-9bf2-b7a149e4cac4.jpg)
+
 ## Hepatitis Viral
 
 La hepatitis viral (o vírica) es una infección que causa inflamación y daño al hígado. La inflamación es una hinchazón que ocurre cuando los tejidos del cuerpo se lesionan o se infectan. La inflamación puede dañar los órganos. Los investigadores han descubierto diferentes tipos de virus NIH external link que causan hepatitis, incluyendo hepatitis A, B, C, D y E.
 
 La hepatitis A y la hepatitis E generalmente se transmiten a través del contacto con alimentos o agua que ha sido contaminada por las heces de una persona infectada. Las personas también pueden contraer hepatitis E comiendo carne poco cocida de cerdo, venado o mariscos.
+
+![ce4cjczugjuxv6tou6mkvyi7vl6jc3sachvcdoaizecfr3dnitcq_3_0](https://user-images.githubusercontent.com/86008397/126924516-e748d657-665a-4130-9ac1-2de8db4699ff.png)
 
 ## Neoplasia 
 La denominación neoplasias malignas engloba más de un centenar de enfermedades que se distinguen entre sí por su origen, etiología, localización anatómica, estructura y características microscópicas, comportamiento clínico y funcional, y por su respuesta al tratamiento 1,24-6. La Clasificación Internacional de Enfermedades-CIE, décima revisión, utiliza criterios topográficos, es decir de acuerdo con la localización anatómica o el órgano de origen del tumor 
