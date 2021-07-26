@@ -12,3 +12,25 @@ Estadísticas totalmente Actualizadas sobre las Muertes mas trágicas de Francia
 ## ENFERMEDADES ESCOGIDAS CON MAYOR NUMERO DE MUERTES
 
 ![KYNJSINQD6HQWEMEI4X7X2PYDI](https://user-images.githubusercontent.com/86008397/126855312-add17549-6178-493d-b9dc-75fc6913205d.jpg)
+
+## Leucemia
+La leucemia es el cáncer de los tejidos de la sangre, incluida la médula ósea. Existen muchos tipos, como la leucemia linfoblástica aguda, la leucemia mieloide aguda y la leucemia linfocítica crónica.
+
+![leucemia_29_l](https://user-images.githubusercontent.com/86008397/126918785-f156e9bf-5689-4dc1-806a-a6f7e4957006.jpg)
+
+## Isquémicas del Corazón
+La cardiopatía isquémica es una enfermedad muy frecuente que afecta a gran parte de la población de los países desarrollados y, también, de los países en vías de desarrollo.
+
+Se estima que aproximadamente 15,4 millones de personas mayores de 20 años padecen cardiopatía isquémica en Estados Unidos, por lo que afecta al 6,4% de la población (7,9% de los hombres y 5,1% de las mujeres).
+
+## Neumonía
+La neumonía es una infección que inflama los sacos aéreos de uno o ambos pulmones. Los sacos aéreos se pueden llenar de líquido o pus (material purulento), lo que provoca tos con flema o pus, fiebre, escalofríos y dificultad para respirar.
+
+## Hepatitis Viral
+
+La hepatitis viral (o vírica) es una infección que causa inflamación y daño al hígado. La inflamación es una hinchazón que ocurre cuando los tejidos del cuerpo se lesionan o se infectan. La inflamación puede dañar los órganos. Los investigadores han descubierto diferentes tipos de virus NIH external link que causan hepatitis, incluyendo hepatitis A, B, C, D y E.
+
+La hepatitis A y la hepatitis E generalmente se transmiten a través del contacto con alimentos o agua que ha sido contaminada por las heces de una persona infectada. Las personas también pueden contraer hepatitis E comiendo carne poco cocida de cerdo, venado o mariscos.
+
+## Neoplasia 
+La denominación neoplasias malignas engloba más de un centenar de enfermedades que se distinguen entre sí por su origen, etiología, localización anatómica, estructura y características microscópicas, comportamiento clínico y funcional, y por su respuesta al tratamiento 1,24-6. La Clasificación Internacional de Enfermedades-CIE, décima revisión, utiliza criterios topográficos, es decir de acuerdo con la localización anatómica o el órgano de origen del tumor 
