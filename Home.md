@@ -43,7 +43,7 @@ La denominación neoplasias malignas engloba más de un centenar de enfermedades
 
 ![Vargas-H -Neoplasias-del-TGI-portada-300x435](https://user-images.githubusercontent.com/86008397/126920199-be3d5464-79d7-4059-931b-b96bd06807ed.jpg)
 
-## País Investigado con casos de mayor Enfermedades
+## País Investigado con casos de Mayor Enfermedades
 
 ![HEIOSHuaVIMzls9kD26XpExvcY8WMZlFA3E](https://user-images.githubusercontent.com/86008397/126952111-2f5ea7c2-61d9-49e9-a7e2-00bf8a6cf333.jpg) 
 
