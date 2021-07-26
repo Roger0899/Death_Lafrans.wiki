@@ -45,5 +45,5 @@ La denominación neoplasias malignas engloba más de un centenar de enfermedades
 
 ## País Investigado con casos de mayor Enfermedades
 
-![HEIOSHuaVIMzls9kD26XpExvcY8WMZlFA3E](https://user-images.githubusercontent.com/86008397/126952111-2f5ea7c2-61d9-49e9-a7e2-00bf8a6cf333.jpg)
-![enfermedades-no-transmisibles-1024x705](https://user-images.githubusercontent.com/86008397/126953045-f25719ad-1e03-44fc-b054-616dec4bcded.png)
+![HEIOSHuaVIMzls9kD26XpExvcY8WMZlFA3E](https://user-images.githubusercontent.com/86008397/126952111-2f5ea7c2-61d9-49e9-a7e2-00bf8a6cf333.jpg) 
+
