@@ -23,6 +23,8 @@ La cardiopatía isquémica es una enfermedad muy frecuente que afecta a gran par
 
 Se estima que aproximadamente 15,4 millones de personas mayores de 20 años padecen cardiopatía isquémica en Estados Unidos, por lo que afecta al 6,4% de la población (7,9% de los hombres y 5,1% de las mujeres).
 
+![Cardio-Isquémica-peq-1200x900](https://user-images.githubusercontent.com/86008397/126920303-501526c6-39a1-4b0a-ae01-4a1339283fc2.jpg)
+
 ## Neumonía
 La neumonía es una infección que inflama los sacos aéreos de uno o ambos pulmones. Los sacos aéreos se pueden llenar de líquido o pus (material purulento), lo que provoca tos con flema o pus, fiebre, escalofríos y dificultad para respirar.
 
@@ -34,3 +36,5 @@ La hepatitis A y la hepatitis E generalmente se transmiten a través del contact
 
 ## Neoplasia 
 La denominación neoplasias malignas engloba más de un centenar de enfermedades que se distinguen entre sí por su origen, etiología, localización anatómica, estructura y características microscópicas, comportamiento clínico y funcional, y por su respuesta al tratamiento 1,24-6. La Clasificación Internacional de Enfermedades-CIE, décima revisión, utiliza criterios topográficos, es decir de acuerdo con la localización anatómica o el órgano de origen del tumor 
+
+![Vargas-H -Neoplasias-del-TGI-portada-300x435](https://user-images.githubusercontent.com/86008397/126920199-be3d5464-79d7-4059-931b-b96bd06807ed.jpg)
